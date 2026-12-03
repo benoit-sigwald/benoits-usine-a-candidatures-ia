@@ -1,0 +1,20 @@
+{
+  "name": "benoits-cv-analyser",
+  "version": "1.0.0",
+  "description": "Benoit's CV Analyser — Pipeline local d'analyse d'offres, génération de CV/lettres DOCX 1 page, scoring ATS et tableau de bord de suivi des candidatures (zéro DB, zéro MCP).",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dashboard": "node dashboard/server.mjs",
+    "cli": "node scripts/cv-cli.mjs",
+    "health": "node scripts/cv-cli.mjs health",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "docx": "^9.0.2"
+  },
+  "license": "MIT"
+}

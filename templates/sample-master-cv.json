@@ -1,0 +1,117 @@
+{
+  "identity": {
+    "name": "Alex MARTIN",
+    "title": "DIRECTEUR TECHNIQUE & ARCHITECTURE CLOUD",
+    "location": "Lyon, France",
+    "phone": "+33 6 00 00 00 00",
+    "email": "alex.martin@example.com",
+    "github": "github.com/alex-martin-demo",
+    "languages": "Français (natif) · Anglais (C1)",
+    "availability": "Préavis 3 mois",
+    "age": "38 ans"
+  },
+  "headings": {
+    "skills": "Compétences clés",
+    "projects": "Projets récents",
+    "career": "Parcours professionnel",
+    "formation": "Formation & certifications"
+  },
+  "labels": {
+    "languages": "LANGUES",
+    "availability": "Disponibilité",
+    "age": "Âge"
+  },
+  "theme": {
+    "primaryColor": "1F4E79",
+    "accentColor": "2E75B6",
+    "cellFill": "F2F4F8",
+    "paleText": "D5E8F0",
+    "font": "Calibri"
+  },
+  "summary": "Leader technique avec 14 ans d'expérience dans la conception d'architectures cloud résilientes et la direction d'équipes produit (15 à 45 ingénieurs). Spécialiste de la modernisation legacy vers microservices, gouvernance FinOps et industrialisation IA/Data en environnement B2B SaaS.",
+  "key_skills": [
+    {
+      "title": "Architecture Cloud",
+      "content": "AWS, Kubernetes, Terraform, systèmes distribués, haute disponibilité, FinOps (-32 % coûts infra)."
+    },
+    {
+      "title": "Leadership & Delivery",
+      "content": "Management 45 ingénieurs, recrutement, organisation Squads/Tribes, OKR, pilotage COMEX."
+    },
+    {
+      "title": "Data & IA Appliquée",
+      "content": "Pipelines temps réel, RAG, évaluation LLM, gouvernance données, conformité RGPD."
+    },
+    {
+      "title": "Ingénierie & DevSecOps",
+      "content": "CI/CD GitHub Actions, observabilité OpenTelemetry, sécurité ISO 27001, Zero Trust."
+    },
+    {
+      "title": "Stratégie Produit",
+      "content": "Roadmap technique, cadrage M&A / due diligence, arbitrage build vs buy, SLA 99,95 %."
+    },
+    {
+      "title": "Transformation Agile",
+      "content": "Réduction du lead time de déploiement de 3 semaines à 2 heures, culture SRE & post-mortems."
+    }
+  ],
+  "recent_ai_projects": [
+    {
+      "company": "Copilote Support B2B",
+      "description": "Déploiement d'un assistant RAG interne sur 40 000 tickets clients, réduisant le temps moyen de résolution de 42 %."
+    },
+    {
+      "company": "Observabilité Automatisée",
+      "description": "Plateforme de triage d'incidents assistée par LLM reliée à Datadog et PagerDuty (-55 % MTTR sur incidents P1)."
+    }
+  ],
+  "career": [
+    {
+      "company": "NovaScale SaaS",
+      "dates": "2022 – Présent",
+      "location": "Lyon",
+      "role": "VP Engineering (45 personnes)",
+      "bullets": [
+        "Piloté la refonte multi-région AWS/Kubernetes supportant 120 M requêtes/jour avec un SLA de 99,96 %.",
+        "Réduit la facture cloud de 1,4 M€ à 950 k€/an (-32 %) via FinOps automatisé et rightsizing workloads.",
+        "Structuré 6 squads produit et abaissé le turnover ingénierie de 22 % à 7 % en 18 mois."
+      ]
+    },
+    {
+      "company": "Helios FinTech",
+      "dates": "2018 – 2022",
+      "location": "Paris",
+      "role": "Head of Architecture & Platform (18 personnes)",
+      "bullets": [
+        "Conduit la migration d'un monolithe Java vers microservices événementiels Kafka sans interruption client.",
+        "Obtenu la certification ISO 27001 en 9 mois et divisé par 4 le nombre d'incidents critiques en production.",
+        "Dirigé la due diligence technique de deux acquisitions (valorisation combinée 35 M€)."
+      ]
+    },
+    {
+      "company": "DataBridge Systems",
+      "dates": "2013 – 2018",
+      "location": "Lyon",
+      "role": "Lead Software Architect",
+      "bullets": [
+        "Conçu la plateforme d'ingestion analytique traitant 2 To/jour pour 80 grands comptes industriels.",
+        "Industrialisé les pipelines CI/CD et les tests d'intégration automatisés sur 14 services cœur."
+      ]
+    }
+  ],
+  "formation": [
+    {
+      "label": "Diplôme",
+      "content": "Ingénieur Informatique & Systèmes Distribués — INSA Lyon (2012)"
+    },
+    {
+      "label": "Certifications",
+      "content": "AWS Solutions Architect Professional · CKA (Kubernetes) · TOGAF 9"
+    }
+  ],
+  "skills_bank": [
+    "Négociation budgétaire CAPEX/OPEX jusqu'à 4 M€/an",
+    "Réponse aux appels d'offres grands comptes et présentations avant-vente C-level",
+    "Mise en place de programmes d'acculturation IA générative pour équipes produit et ops"
+  ]
+}

@@ -1,0 +1,1592 @@
+﻿<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Benoit's CV Analyser &mdash; Suivi des Candidatures | Arx Consulting</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <base href="./">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&family=SF+Pro+Text:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --apple-bg: #f5f5f7;
+      --apple-card: #ffffff;
+      --apple-card-hover: #fafafa;
+      --apple-nav: rgba(255, 255, 255, 0.82);
+      --apple-drawer: #ffffff;
+
+      --text-primary: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --text-tertiary: #86868b;
+
+      --apple-blue: #0071e3;
+      --apple-blue-hover: #0077ed;
+      --apple-blue-subtle: rgba(0, 113, 227, 0.08);
+
+      --apple-green: #34c759;
+      --apple-green-subtle: rgba(52, 199, 89, 0.12);
+      --apple-green-text: #15803d;
+
+      --apple-orange: #ff9500;
+      --apple-orange-subtle: rgba(255, 149, 0, 0.12);
+      --apple-orange-text: #b45309;
+
+      --apple-red: #ff3b30;
+      --apple-red-subtle: rgba(255, 59, 48, 0.10);
+      --apple-red-text: #dc2626;
+
+      --apple-purple: #5856d6;
+      --apple-purple-subtle: rgba(88, 86, 214, 0.12);
+      --apple-purple-text: #4f46e5;
+
+      --apple-gray-subtle: rgba(142, 142, 147, 0.12);
+      --apple-gray-text: #4b5563;
+
+      --border-subtle: rgba(0, 0, 0, 0.08);
+      --border-hairline: rgba(0, 0, 0, 0.05);
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+      --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+      --shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.08);
+
+      --radius-xl: 18px;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
+      --radius-pill: 9999px;
+
+      --transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--apple-bg);
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.47;
+      letter-spacing: -0.01em;
+    }
+
+    /* ---- Apple Frosted Glass Navigation Bar ---- */
+    header.apple-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--apple-nav);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0.75rem 1.5rem;
+    }
+
+    .nav-container {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-logo-badge {
+      width: 36px;
+      height: 36px;
+      background: var(--apple-blue);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0, 113, 227, 0.3);
+    }
+
+    .brand-logo-badge img {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+    }
+
+    .brand-titles h1 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+
+    .brand-titles p {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .nav-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      text-decoration: none;
+      color: var(--text-primary);
+      background: rgba(0, 0, 0, 0.04);
+      border: 1px solid var(--border-subtle);
+      transition: var(--transition);
+    }
+    .nav-link-btn:hover {
+      background: rgba(0, 0, 0, 0.08);
+      color: var(--apple-blue);
+    }
+
+    .nav-link-btn.active {
+      background: var(--apple-blue-subtle);
+      color: var(--apple-blue);
+      border-color: rgba(0, 113, 227, 0.25);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .btn-refresh {
+      background: var(--apple-blue);
+      color: #ffffff;
+      border: none;
+      padding: 0.42rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: var(--transition);
+      box-shadow: 0 1px 3px rgba(0, 113, 227, 0.25);
+    }
+    .btn-refresh:hover {
+      background: var(--apple-blue-hover);
+    }
+    .btn-refresh:disabled {
+      opacity: 0.6;
+      cursor: default;
+    }
+
+    /* ---- Main Container ---- */
+    main.main-content {
+      max-width: 1360px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* ---- KPI Cards (Apple Numbers style) ---- */
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+
+    .kpi-card {
+      background: var(--apple-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.15rem 1.35rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      transition: var(--transition);
+    }
+    .kpi-card:hover {
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    .kpi-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .kpi-value {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--text-primary);
+    }
+
+    .kpi-desc {
+      font-size: 0.78rem;
+      color: var(--text-tertiary);
+    }
+
+    /* ---- Priority Section ---- */
+    .priority-section {
+      background: var(--apple-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 1.35rem 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .priority-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .priority-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .priority-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1rem;
+    }
+
+    .priority-card {
+      background: var(--apple-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .priority-card:hover {
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.15);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .priority-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .priority-company {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .priority-role {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .priority-when {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--apple-blue);
+    }
+
+    .priority-todo {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+      background: #ffffff;
+      padding: 0.5rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+    }
+
+    /* ---- Controls Toolbar ---- */
+    .controls-panel {
+      background: var(--apple-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 1rem 1.25rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .controls-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      flex: 1;
+      min-width: 260px;
+      position: relative;
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--apple-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0.55rem 0.95rem 0.55rem 2.25rem;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      outline: none;
+      transition: var(--transition);
+    }
+    .search-input:focus {
+      background: #ffffff;
+      border-color: var(--apple-blue);
+      box-shadow: 0 0 0 3px var(--apple-blue-subtle);
+    }
+
+    .search-svg {
+      position: absolute;
+      left: 0.75rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-tertiary);
+      pointer-events: none;
+    }
+
+    .controls-right-group {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .sort-select {
+      background: var(--apple-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      color: var(--text-primary);
+      padding: 0.5rem 0.85rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      outline: none;
+      cursor: pointer;
+    }
+
+    /* Segmented Control (Apple style) */
+    .segmented-picker {
+      display: inline-flex;
+      background: rgba(118, 118, 128, 0.12);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .segmented-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: var(--transition);
+    }
+    .segmented-btn.active {
+      background: #ffffff;
+      color: var(--text-primary);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      font-weight: 600;
+    }
+
+    /* Filter Chips */
+    .chips-row {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-chip {
+      background: var(--apple-bg);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      border-radius: var(--radius-pill);
+      padding: 0.3rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: var(--transition);
+    }
+    .filter-chip:hover {
+      border-color: rgba(0, 0, 0, 0.2);
+      color: var(--text-primary);
+    }
+    .filter-chip.active {
+      background: var(--text-primary);
+      color: #ffffff;
+      border-color: var(--text-primary);
+    }
+
+    .chip-count {
+      opacity: 0.75;
+      font-size: 0.72rem;
+    }
+
+    /* ---- Table View ---- */
+    .table-card {
+      background: var(--apple-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      overflow-x: auto;
+      box-shadow: var(--shadow-card);
+    }
+
+    table.apple-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      text-align: left;
+    }
+
+    th {
+      background: #fafafa;
+      color: var(--text-tertiary);
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+    }
+    th:hover {
+      color: var(--text-primary);
+    }
+
+    td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border-hairline);
+      vertical-align: middle;
+    }
+
+    tr.app-row {
+      transition: background 0.15s ease;
+      cursor: pointer;
+    }
+    tr.app-row:hover {
+      background: #f8fafc;
+    }
+
+    .col-rank { color: var(--text-tertiary); font-size: 0.78rem; width: 36px; }
+    .col-company { font-weight: 600; color: var(--text-primary); }
+    .col-role { color: var(--text-secondary); font-weight: 400; }
+    .col-loc { color: var(--text-tertiary); font-size: 0.8rem; }
+    .col-remu { font-weight: 600; color: var(--apple-blue); white-space: nowrap; font-family: "JetBrains Mono", monospace; font-size: 0.82rem; }
+
+    /* ---- Status Badges (Minimalist Apple Pills) ---- */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.22rem 0.65rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .badge-offer { background: var(--apple-green-subtle); color: var(--apple-green-text); }
+    .badge-interview { background: var(--apple-blue-subtle); color: var(--apple-blue); }
+    .badge-sent { background: var(--apple-purple-subtle); color: var(--apple-purple-text); }
+    .badge-draft { background: var(--apple-orange-subtle); color: var(--apple-orange-text); }
+    .badge-rejected { background: var(--apple-gray-subtle); color: var(--apple-gray-text); }
+
+    /* ATS Gauge Pill */
+    .ats-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+    .ats-high { background: var(--apple-green-subtle); color: var(--apple-green-text); }
+    .ats-mid { background: var(--apple-blue-subtle); color: var(--apple-blue); }
+    .ats-neutral { background: var(--apple-gray-subtle); color: var(--apple-gray-text); }
+
+    /* ---- Cards Grid View ---- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+    }
+
+    .app-card {
+      background: var(--apple-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      box-shadow: var(--shadow-card);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .app-card:hover {
+      box-shadow: var(--shadow-elevated);
+      transform: translateY(-1px);
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .card-comp {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .card-role {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .card-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-tertiary);
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    /* ---- Apple Inspector Drawer (Slide-over Sheet) ---- */
+    .drawer-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(4px);
+      z-index: 1000;
+      display: none;
+      align-items: flex-start;
+      justify-content: flex-end;
+    }
+    .drawer-overlay.active { display: flex; }
+
+    .drawer-panel {
+      background: var(--apple-drawer);
+      width: 100%;
+      max-width: 580px;
+      height: 100vh;
+      overflow-y: auto;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      box-shadow: -8px 0 32px rgba(0, 0, 0, 0.12);
+      animation: slideIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }
+
+    .drawer-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .drawer-close {
+      background: rgba(0, 0, 0, 0.05);
+      border: none;
+      color: var(--text-secondary);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .drawer-close:hover {
+      background: rgba(0, 0, 0, 0.1);
+      color: var(--text-primary);
+    }
+
+    .drawer-section {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .drawer-section-title {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-tertiary);
+      font-weight: 600;
+    }
+
+    .drawer-box {
+      background: var(--apple-bg);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+      font-size: 0.86rem;
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+
+    .drawer-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    /* ---- Footer ---- */
+    footer.app-footer {
+      text-align: center;
+      color: var(--text-tertiary);
+      font-size: 0.8rem;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      align-items: center;
+    }
+
+    .spin {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 2px solid currentColor;
+      border-top-color: transparent;
+      border-radius: 50%;
+      animation: spinAnim 0.7s linear infinite;
+    }
+    @keyframes spinAnim { to { transform: rotate(360deg); } }
+
+    /* ---- Clickable KPI & Modal Styles ---- */
+    .clickable-kpi {
+      cursor: pointer;
+      position: relative;
+      transition: var(--transition);
+    }
+    .clickable-kpi:hover {
+      border-color: rgba(0, 113, 227, 0.4);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-elevated);
+    }
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(8px);
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-panel {
+      background: var(--apple-card);
+      width: 100%;
+      max-width: 640px;
+      max-height: 85vh;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: modalPop 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.96) translateY(8px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #fafafa;
+    }
+    .modal-body {
+      padding: 1.25rem 1.5rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .interview-item {
+      background: #ffffff;
+      border: 1px solid var(--border-hairline);
+      border-left: 4px solid var(--apple-blue);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .interview-item:hover {
+      border-color: var(--apple-blue);
+      transform: translateX(3px);
+    }
+    .interview-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .interview-item-company {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text-primary);
+    }
+    .interview-item-role {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .interview-timing-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #0066cc;
+      background: #e8f2fe;
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      align-self: flex-start;
+    }
+
+    @media (max-width: 768px) {
+      .nav-container { flex-direction: column; align-items: flex-start; }
+      .drawer-panel { max-width: 100%; }
+      .priority-grid { grid-template-columns: 1fr; }
+      .modal-panel { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Apple Frosted Glass Navigation Bar -->
+  <header class="apple-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="https://arx-consulting.com" target="_blank" rel="noopener noreferrer" class="brand-group" title="Visiter arx-consulting.com">
+          <div class="brand-logo-badge">
+            <img src="assets/arx-logo-blanc.png" alt="Arx Consulting Logo" onerror="this.src='favicon.png'">
+          </div>
+          <div class="brand-titles">
+            <h1>Benoit's CV Analyser</h1>
+            <p id="candidateSubtitle">Suivi local des candidatures &bull; Arx Consulting</p>
+          </div>
+        </a>
+
+        <div class="nav-links">
+          <button type="button" class="nav-link-btn" onclick="openMasterCvModal()" title="Consulter ou modifier master-cv.json">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+            <span>Master CV</span>
+          </button>
+
+          <button type="button" class="nav-link-btn" onclick="openLocalFolder('__background__')" title="Ouvrir le dossier my-background pour dÃ©poser vos anciens CV">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+            <span>Mes documents (<span id="bgCount">0</span>)</span>
+          </button>
+
+          <button type="button" class="nav-link-btn" onclick="openLocalFolder('__root__')" title="Ouvrir le rÃ©pertoire CV local">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+            <span>Dossier local</span>
+          </button>
+
+          <a href="https://arx-consulting.com" target="_blank" rel="noopener noreferrer" class="nav-link-btn" style="border-color: rgba(0, 113, 227, 0.35); color: var(--apple-blue); background: rgba(0, 113, 227, 0.05);" title="Arx Consulting">
+            <span>arx-consulting.com &rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <button id="btnRefresh" class="btn-refresh" onclick="loadApplications()">
+          <svg id="refreshSvg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          <span>Actualiser</span>
+          <span id="countBadge" style="background: rgba(255,255,255,0.25); padding: 1px 6px; border-radius: 6px; font-size: 0.72rem;">...</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Layout -->
+  <main class="main-content">
+
+    <!-- KPI Summary Grid -->
+    <div class="kpi-row">
+      <div class="kpi-card">
+        <span class="kpi-label">Dossiers &amp; Pipeline</span>
+        <span class="kpi-value" id="kpiTotal">0</span>
+        <span class="kpi-desc" id="kpiPipelineSub">0 en attente &bull; 0 rejets</span>
+      </div>
+
+      <div class="kpi-card">
+        <span class="kpi-label">Accords &amp; Entretiens</span>
+        <span class="kpi-value" id="kpiInterviews" style="color: var(--apple-green-text);">0</span>
+        <span class="kpi-desc">Processus qualifiÃ©s en cours</span>
+      </div>
+
+      <div class="kpi-card">
+        <span class="kpi-label">Score ATS Maximal</span>
+        <span class="kpi-value" id="kpiAtsMax" style="color: var(--apple-blue);">0%</span>
+        <span class="kpi-desc" id="kpiAtsAvg">Moyenne : --%</span>
+      </div>
+
+      <div class="kpi-card">
+        <span class="kpi-label">Stockage Local</span>
+        <span class="kpi-value" id="kpiStorage" style="font-size: 1.25rem;">100% PC</span>
+        <span class="kpi-desc" id="kpiCvRootDesc">Fichiers JSON &bull; ZÃ©ro DB</span>
+      </div>
+
+      <div class="kpi-card clickable-kpi" id="kpiInterviewsCard" onclick="openInterviewsModal()" title="Cliquer pour afficher les entretiens enregistrÃ©s">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <span class="kpi-label">Entretiens Ã  Venir</span>
+          <span style="font-size: 0.72rem; color: var(--apple-blue); font-weight: 600; text-transform: none;">Planning &rarr;</span>
+        </div>
+        <span class="kpi-value" id="kpiUpcomingCount" style="color: var(--apple-blue);">0</span>
+        <span class="kpi-desc" id="kpiUpcomingSub">Dates renseignÃ©es</span>
+      </div>
+    </div>
+
+    <!-- Active Deals Section -->
+    <section class="priority-section" id="sectionPriority" style="display: none;">
+      <div class="priority-header">
+        <h2 class="priority-title">OpportunitÃ©s ClÃ©s &amp; Prochaines Ã‰chÃ©ances</h2>
+        <span style="font-size: 0.78rem; color: var(--text-tertiary);" id="prioritySub">Accords et tours de qualification</span>
+      </div>
+      <div class="priority-grid" id="priorityContainer"></div>
+    </section>
+
+    <!-- Toolbar: Search & Filters -->
+    <div class="controls-panel">
+      <div class="controls-top-row">
+        <div class="search-wrap">
+          <svg class="search-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="searchInput" class="search-input" placeholder="Rechercher par entreprise, poste, lieu, mots-clÃ©s..." oninput="handleSearch()">
+        </div>
+
+        <div class="controls-right-group">
+          <select id="sortSelect" class="sort-select" onchange="handleSort(this.value)">
+            <option value="ats_desc">Score ATS (dÃ©croissant)</option>
+            <option value="ats_asc">Score ATS (croissant)</option>
+            <option value="company_asc">Entreprise (A &rarr; Z)</option>
+            <option value="status">Statut</option>
+            <option value="recent">Plus rÃ©cents</option>
+          </select>
+
+          <div class="segmented-picker">
+            <button class="segmented-btn active" id="btnViewTable" onclick="setViewMode('table')">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+              Tableau
+            </button>
+            <button class="segmented-btn" id="btnViewCards" onclick="setViewMode('cards')">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              Cartes
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Chips -->
+      <div class="chips-row" id="filterChips">
+        <button class="filter-chip active" data-status="all" onclick="filterStatus('all')">
+          Tous <span class="chip-count" id="chipCountAll">(0)</span>
+        </button>
+        <button class="filter-chip" data-status="offer" onclick="filterStatus('offer')">
+          Accords <span class="chip-count" id="chipCountOffer">(0)</span>
+        </button>
+        <button class="filter-chip" data-status="interview" onclick="filterStatus('interview')">
+          Entretiens <span class="chip-count" id="chipCountInterview">(0)</span>
+        </button>
+        <button class="filter-chip" data-status="sent" onclick="filterStatus('sent')">
+          En attente <span class="chip-count" id="chipCountSent">(0)</span>
+        </button>
+        <button class="filter-chip" data-status="draft" onclick="filterStatus('draft')">
+          Brouillons <span class="chip-count" id="chipCountDraft">(0)</span>
+        </button>
+        <button class="filter-chip" data-status="rejected" onclick="filterStatus('rejected')">
+          RejetÃ©s <span class="chip-count" id="chipCountRejected">(0)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Table View -->
+    <div class="table-card" id="tableViewContainer">
+      <table class="apple-table">
+        <thead>
+          <tr>
+            <th class="col-rank" onclick="toggleSort('rank')">#</th>
+            <th onclick="toggleSort('company')">Entreprise</th>
+            <th onclick="toggleSort('role')">Poste</th>
+            <th onclick="toggleSort('location')">Lieu</th>
+            <th onclick="toggleSort('ats')">ATS</th>
+            <th onclick="toggleSort('status')">Statut</th>
+            <th onclick="toggleSort('remu')">RÃ©munÃ©ration Cible</th>
+            <th style="text-align: right;">Fiche</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <tr><td colspan="8" style="padding: 2.5rem; text-align: center; color: var(--text-tertiary);">Chargement de vos dossiers locaux...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Cards View -->
+    <div class="cards-grid" id="cardsViewContainer" style="display: none;"></div>
+
+  </main>
+
+  <!-- Slide-Over Inspector Drawer (avec Ã©dition locale directe) -->
+  <div class="drawer-overlay" id="drawerOverlay" onclick="handleBackdropClick(event)">
+    <div class="drawer-panel" id="drawerPanel">
+      <div class="drawer-header">
+        <div>
+          <div id="drawerCompany" style="font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em;">Entreprise</div>
+          <div id="drawerRole" style="font-size: 0.95rem; color: var(--text-secondary); margin-top: 0.15rem;">Poste</div>
+        </div>
+        <button class="drawer-close" onclick="closeDrawer()" title="Fermer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- Quick Metrics Strip -->
+      <div class="drawer-grid-2">
+        <div class="drawer-box">
+          <div class="drawer-section-title">Score ATS</div>
+          <div id="drawerAtsWrap" style="margin-top: 0.35rem; display: flex; align-items: baseline; gap: 0.5rem;">
+            <span id="drawerAtsScore" style="font-size: 1.5rem; font-weight: 700; color: var(--apple-green-text);">--</span>
+            <span id="drawerAtsBefore" style="font-size: 0.82rem; color: var(--text-tertiary); text-decoration: line-through;"></span>
+          </div>
+        </div>
+
+        <div class="drawer-box">
+          <div class="drawer-section-title">Statut Actuel</div>
+          <select id="drawerStatusSelect" class="sort-select" style="margin-top: 0.35rem; width: 100%;">
+            <option value="draft">Brouillon</option>
+            <option value="sent">EnvoyÃ© / En attente</option>
+            <option value="interview">Entretien</option>
+            <option value="offer">Accord / Offre</option>
+            <option value="rejected">RejetÃ©</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Local Dossier Files -->
+      <div class="drawer-section">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <div class="drawer-section-title">Fichiers du dossier local</div>
+          <button type="button" class="nav-link-btn" id="btnOpenDossierFolder" style="font-size: 0.76rem; padding: 0.25rem 0.65rem;">
+            Ouvrir le dossier &rarr;
+          </button>
+        </div>
+        <div class="drawer-box" id="drawerFilesList" style="display: flex; flex-wrap: wrap; gap: 0.45rem;">--</div>
+      </div>
+
+      <!-- Location -->
+      <div class="drawer-box">
+        <div class="drawer-section-title">Localisation &amp; ModalitÃ©s</div>
+        <div id="drawerLocation" style="font-weight: 500; margin-top: 0.2rem;">--</div>
+      </div>
+
+      <!-- Compensation / Salary Benchmark -->
+      <div class="drawer-section">
+        <div class="drawer-section-title">Benchmark Salarial</div>
+        <div class="drawer-box" id="drawerSalary">--</div>
+      </div>
+
+      <!-- Editable Notes & Next Action -->
+      <div class="drawer-section">
+        <div class="drawer-section-title" style="color: var(--apple-blue);">Ã‰changes, Suivi &amp; Prochain RDV</div>
+        <div class="drawer-box" style="border-left: 3px solid var(--apple-blue); display: flex; flex-direction: column; gap: 0.55rem;">
+          <input type="text" id="drawerNextActionInput" class="search-input" style="padding-left: 0.75rem;" placeholder="Prochaine action ou date d'entretien (ex: 15/12 14h00 - Entretien RH)">
+          <textarea id="drawerNotesInput" rows="4" style="width: 100%; border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.6rem; font-family: inherit; font-size: 0.85rem; resize: vertical;" placeholder="Notes d'Ã©changes, contacts recruteurs, retours..."></textarea>
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span id="drawerSaveFeedback" style="font-size: 0.78rem; color: var(--apple-green-text);"></span>
+            <button type="button" class="btn-refresh" onclick="saveDrawerEdits()" style="padding: 0.4rem 0.9rem;">Enregistrer</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Strategy & Positioning -->
+      <div class="drawer-section">
+        <div class="drawer-section-title">Positionnement StratÃ©gique</div>
+        <div class="drawer-box" id="drawerPositioning">--</div>
+      </div>
+
+      <!-- Company Analysis -->
+      <div class="drawer-section" id="drawerCompanySection">
+        <div class="drawer-section-title">Analyse Entreprise</div>
+        <div class="drawer-box" id="drawerCompanyAnalysis">--</div>
+      </div>
+
+      <!-- Hard Gates & Keywords -->
+      <div class="drawer-section" id="drawerGatesSection">
+        <div class="drawer-section-title">CritÃ¨res ClÃ©s &amp; Mots-ClÃ©s</div>
+        <div class="drawer-box" id="drawerGates">--</div>
+      </div>
+
+      <!-- Job Spec Preview -->
+      <div class="drawer-section" id="drawerSpecSection">
+        <div class="drawer-section-title">SpÃ©cifications du Poste</div>
+        <div class="drawer-box" id="drawerJobSpec" style="max-height: 220px; overflow-y: auto; white-space: pre-wrap; font-size: 0.82rem; font-family: monospace;">--</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Upcoming Interviews Modal -->
+  <div class="modal-overlay" id="interviewsModalOverlay" onclick="handleModalBackdropClick(event)">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div style="font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em;">Planning des Entretiens &amp; RDV</div>
+          <div style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.2rem;">Dossiers au statut Entretien ou avec prochaine Ã©chÃ©ance</div>
+        </div>
+        <button class="drawer-close" onclick="closeInterviewsModal()" title="Fermer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="interviewsListContainer"></div>
+    </div>
+  </div>
+
+  <!-- Master CV Modal -->
+  <div class="modal-overlay" id="masterCvModalOverlay" onclick="if (event.target === this) closeMasterCvModal()">
+    <div class="modal-panel" style="max-width: 780px;">
+      <div class="modal-header">
+        <div>
+          <div style="font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em;">Master CV (master-cv.json)</div>
+          <div id="masterCvPathLabel" style="font-size: 0.78rem; color: var(--text-secondary); margin-top: 0.2rem;">Fichier local</div>
+        </div>
+        <button class="drawer-close" onclick="closeMasterCvModal()" title="Fermer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="display: flex; flex-direction: column; gap: 0.75rem;">
+        <textarea id="masterCvEditor" rows="18" style="width: 100%; border: 1px solid var(--border-subtle); border-radius: 10px; padding: 0.8rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; line-height: 1.45;"></textarea>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <span id="masterCvFeedback" style="font-size: 0.8rem; color: var(--text-secondary);"></span>
+          <button type="button" class="btn-refresh" onclick="saveMasterCvEdits()">Enregistrer master-cv.json</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div>
+      <a href="https://arx-consulting.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; font-weight: 500;">Arx Consulting</a>
+      &bull; Benoit's CV Analyser (100% local)
+    </div>
+    <div id="footerMeta">Stockage local &bull; SynchronisÃ©</div>
+  </footer>
+
+  <script>
+    const STATUS_MAP = {
+      offer: { label: 'Accord', cls: 'badge-offer' },
+      interview: { label: 'Entretien', cls: 'badge-interview' },
+      sent: { label: 'EnvoyÃ©', cls: 'badge-sent' },
+      draft: { label: 'Brouillon', cls: 'badge-draft' },
+      rejected: { label: 'RejetÃ©', cls: 'badge-rejected' }
+    };
+
+    let RAW_DATA = [];
+    let CURRENT_FILTER = 'all';
+    let SEARCH_QUERY = '';
+    let SORT_BY = 'ats_desc';
+    let VIEW_MODE = 'table';
+    let ACTIVE_APP = null;
+
+    function esc(s) {
+      if (s == null) return '';
+      return String(s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function formatSalary(sb) {
+      if (!sb) return '&mdash;';
+      if (typeof sb === 'string') return esc(sb);
+      const parts = [];
+      if (sb.package_year_eur) parts.push(esc(sb.package_year_eur) + ' pkg');
+      else if (sb.range_year_eur) parts.push(esc(sb.range_year_eur) + ' â‚¬/an');
+      else if (sb.base_year_eur) parts.push(esc(sb.base_year_eur) + ' â‚¬ base');
+      else if (sb.range_year) parts.push(esc(sb.range_year) + ' ' + esc(sb.currency || ''));
+      else if (sb.base_year) parts.push(esc(sb.base_year) + ' ' + esc(sb.currency || ''));
+      if (sb.day_rate) parts.push('TJM ' + esc(sb.day_rate) + ' â‚¬/j');
+      return parts.length ? parts.join(' &bull; ') : '&mdash;';
+    }
+
+    function getAtsBadge(score) {
+      if (!score) return '<span style="color: var(--text-tertiary)">&mdash;</span>';
+      const num = parseInt(score, 10);
+      let cls = 'ats-neutral';
+      if (num >= 88) cls = 'ats-high';
+      else if (num >= 75) cls = 'ats-mid';
+      return `<span class="ats-pill ${cls}">${num}%</span>`;
+    }
+
+    function getStatusBadge(st) {
+      const info = STATUS_MAP[st] || { label: st || 'Brouillon', cls: 'badge-draft' };
+      return `<span class="badge ${info.cls}">${info.label}</span>`;
+    }
+
+    function getScheduledInterviews() {
+      return RAW_DATA.filter(r => r.status === 'interview' || r.next_interview || r.next_action);
+    }
+
+    async function loadApplications() {
+      const btn = document.getElementById('btnRefresh');
+      const svg = document.getElementById('refreshSvg');
+      btn.disabled = true;
+      svg.classList.add('spin');
+
+      try {
+        const res = await fetch('/api/applications', { cache: 'no-store' });
+        const json = await res.json();
+        if (!json.ok) throw new Error(json.error || 'Erreur API');
+
+        RAW_DATA = json.rows || [];
+        updateDashboard(json);
+      } catch (err) {
+        console.error('Erreur:', err);
+        document.getElementById('tableBody').innerHTML = `
+          <tr><td colspan="8" style="padding: 2rem; text-align: center; color: var(--apple-red-text);">
+            Erreur lors de la lecture locale : ${esc(err.message)}
+          </td></tr>
+        `;
+      } finally {
+        btn.disabled = false;
+        svg.classList.remove('spin');
+      }
+    }
+
+    function updateDashboard(json) {
+      if (json.candidateName) {
+        document.getElementById('candidateSubtitle').textContent = `${json.candidateName} â€” Suivi des candidatures`;
+      }
+      if (json.cvRoot) {
+        document.getElementById('kpiCvRootDesc').textContent = json.cvRoot;
+      }
+      document.getElementById('bgCount').textContent = json.backgroundCount ?? 0;
+
+      const total = RAW_DATA.length;
+      document.getElementById('kpiTotal').textContent = total;
+      document.getElementById('countBadge').textContent = total;
+
+      const sent = RAW_DATA.filter(r => r.status === 'sent').length;
+      const rejected = RAW_DATA.filter(r => r.status === 'rejected').length;
+      document.getElementById('kpiPipelineSub').textContent = `${sent} en attente Â· ${rejected} rejets`;
+
+      const interviews = RAW_DATA.filter(r => r.status === 'interview' || r.status === 'offer').length;
+      document.getElementById('kpiInterviews').textContent = interviews;
+
+      const scores = RAW_DATA.map(r => r.ats_score_after).filter(s => typeof s === 'number' && s > 0);
+      const maxScore = scores.length ? Math.max(...scores) : 0;
+      const avgScore = scores.length ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : 0;
+      document.getElementById('kpiAtsMax').textContent = maxScore + '%';
+      document.getElementById('kpiAtsAvg').textContent = `Moyenne : ${avgScore}% (${scores.length} Ã©valuÃ©s)`;
+
+      const scheduled = getScheduledInterviews();
+      document.getElementById('kpiUpcomingCount').textContent = scheduled.length;
+      document.getElementById('kpiUpcomingSub').textContent = `${scheduled.length} dossier${scheduled.length > 1 ? 's' : ''} actif${scheduled.length > 1 ? 's' : ''}`;
+
+      const counts = { all: total, offer: 0, interview: 0, sent: 0, draft: 0, rejected: 0 };
+      RAW_DATA.forEach(r => { if (counts[r.status] !== undefined) counts[r.status]++; });
+      document.getElementById('chipCountAll').textContent = `(${counts.all})`;
+      document.getElementById('chipCountOffer').textContent = `(${counts.offer})`;
+      document.getElementById('chipCountInterview').textContent = `(${counts.interview})`;
+      document.getElementById('chipCountSent').textContent = `(${counts.sent})`;
+      document.getElementById('chipCountDraft').textContent = `(${counts.draft})`;
+      document.getElementById('chipCountRejected').textContent = `(${counts.rejected})`;
+
+      renderPriorityDeals();
+      renderListing();
+
+      if (json.updated) {
+        document.getElementById('footerMeta').textContent = 'SynchronisÃ© le ' + new Date(json.updated).toLocaleString('fr-FR');
+      }
+    }
+
+    function renderPriorityDeals() {
+      const container = document.getElementById('priorityContainer');
+      const deals = RAW_DATA.filter(r => r.status === 'offer' || r.status === 'interview' || r.next_action);
+
+      if (!deals.length) {
+        document.getElementById('sectionPriority').style.display = 'none';
+        return;
+      }
+      document.getElementById('sectionPriority').style.display = 'block';
+      container.innerHTML = deals.map(d => {
+        const isOffer = d.status === 'offer';
+        const actionLine = d.next_action || d.next_interview || d.cv_notes || 'Processus en cours.';
+        return `
+          <div class="priority-card ${isOffer ? 'is-offer' : ''}" onclick="openDrawerById('${esc(d.id)}')">
+            <div class="priority-top">
+              <span class="priority-company">${esc(d.company)}</span>
+              ${getStatusBadge(d.status)}
+            </div>
+            <div class="priority-role">${esc(d.role || 'Poste')}</div>
+            <div class="priority-action-box">${esc(actionLine)}</div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.25rem;">
+              <span style="font-size: 0.78rem; color: var(--text-secondary);">${formatSalary(d.salary_benchmark)}</span>
+              ${getAtsBadge(d.ats_score_after)}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function getFilteredData() {
+      let data = [...RAW_DATA];
+      if (CURRENT_FILTER !== 'all') data = data.filter(r => r.status === CURRENT_FILTER);
+      if (SEARCH_QUERY) {
+        const q = SEARCH_QUERY.toLowerCase();
+        data = data.filter(r =>
+          [r.company, r.role, r.location, r.cv_notes, r.keywords, r.positioning]
+            .some(v => v && String(v).toLowerCase().includes(q))
+        );
+      }
+      const order = { offer: 1, interview: 2, sent: 3, draft: 4, rejected: 5 };
+      data.sort((a, b) => {
+        if (SORT_BY === 'ats_desc') return (b.ats_score_after || 0) - (a.ats_score_after || 0);
+        if (SORT_BY === 'ats_asc') return (a.ats_score_after || 0) - (b.ats_score_after || 0);
+        if (SORT_BY === 'company_asc') return String(a.company).localeCompare(String(b.company));
+        if (SORT_BY === 'status') return (order[a.status] || 9) - (order[b.status] || 9);
+        if (SORT_BY === 'recent') return String(b.updated_at || '').localeCompare(String(a.updated_at || ''));
+        return 0;
+      });
+      return data;
+    }
+
+    function renderListing() {
+      const data = getFilteredData();
+      const tbody = document.getElementById('tableBody');
+      const cards = document.getElementById('cardsViewContainer');
+
+      if (!data.length) {
+        const emptyMsg = RAW_DATA.length === 0
+          ? 'Aucune candidature encore enregistrÃ©e. Lancez <code>/apply</code> dans votre assistant IA sur une offre pour crÃ©er votre premier dossier.'
+          : 'Aucun dossier ne correspond Ã  ce filtre.';
+        tbody.innerHTML = `<tr><td colspan="8" style="padding: 2.5rem; text-align: center; color: var(--text-tertiary);">${emptyMsg}</td></tr>`;
+        cards.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 2.5rem; color: var(--text-tertiary);">${emptyMsg}</div>`;
+        return;
+      }
+
+      tbody.innerHTML = data.map((r, i) => `
+        <tr onclick="openDrawerById('${esc(r.id)}')">
+          <td class="col-rank">${i + 1}</td>
+          <td class="cell-company">${esc(r.company)}</td>
+          <td class="cell-role">${esc(r.role || 'â€”')}</td>
+          <td class="cell-location">${esc(r.location || 'â€”')}</td>
+          <td>${getAtsBadge(r.ats_score_after)}</td>
+          <td>${getStatusBadge(r.status)}</td>
+          <td class="cell-remu">${formatSalary(r.salary_benchmark)}</td>
+          <td style="text-align: right; color: var(--apple-blue); font-weight: 600; font-size: 0.82rem;">Ouvrir &rarr;</td>
+        </tr>
+      `).join('');
+
+      cards.innerHTML = data.map(r => `
+        <div class="deal-card" onclick="openDrawerById('${esc(r.id)}')">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem;">
+            <div>
+              <div style="font-weight: 700; font-size: 1rem;">${esc(r.company)}</div>
+              <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.15rem;">${esc(r.role || 'â€”')}</div>
+            </div>
+            ${getStatusBadge(r.status)}
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-tertiary);">${esc(r.location || 'Lieu non prÃ©cisÃ©')}</div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 0.5rem; border-top: 1px solid var(--border-subtle);">
+            <span style="font-size: 0.8rem; font-weight: 500;">${formatSalary(r.salary_benchmark)}</span>
+            ${getAtsBadge(r.ats_score_after)}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterStatus(status) {
+      CURRENT_FILTER = status;
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.toggle('active', c.dataset.status === status));
+      renderListing();
+    }
+    function handleSearch() {
+      SEARCH_QUERY = document.getElementById('searchInput').value.trim();
+      renderListing();
+    }
+    function handleSort(val) {
+      SORT_BY = val;
+      renderListing();
+    }
+    function toggleSort(col) {
+      if (col === 'company') SORT_BY = 'company_asc';
+      else if (col === 'ats') SORT_BY = SORT_BY === 'ats_desc' ? 'ats_asc' : 'ats_desc';
+      else if (col === 'status') SORT_BY = 'status';
+      document.getElementById('sortSelect').value = SORT_BY;
+      renderListing();
+    }
+    function setViewMode(mode) {
+      VIEW_MODE = mode;
+      document.getElementById('tableViewContainer').style.display = mode === 'table' ? 'block' : 'none';
+      document.getElementById('cardsViewContainer').style.display = mode === 'cards' ? 'grid' : 'none';
+      document.getElementById('btnViewTable').classList.toggle('active', mode === 'table');
+      document.getElementById('btnViewCards').classList.toggle('active', mode === 'cards');
+    }
+
+    function openDrawerById(id) {
+      const app = RAW_DATA.find(r => r.id === id);
+      if (!app) return;
+      ACTIVE_APP = app;
+
+      document.getElementById('drawerCompany').textContent = app.company || 'Entreprise';
+      document.getElementById('drawerRole').textContent = app.role || 'Poste';
+      document.getElementById('drawerAtsScore').textContent = app.ats_score_after ? app.ats_score_after + '%' : '--';
+      document.getElementById('drawerAtsBefore').textContent = app.ats_score_before ? app.ats_score_before + '%' : '';
+      document.getElementById('drawerStatusSelect').value = app.status || 'draft';
+      document.getElementById('drawerLocation').textContent = app.location || 'Non spÃ©cifiÃ©';
+      document.getElementById('drawerNextActionInput').value = app.next_action || app.next_interview || '';
+      document.getElementById('drawerNotesInput').value = app.cv_notes || '';
+      document.getElementById('drawerSaveFeedback').textContent = '';
+
+      document.getElementById('btnOpenDossierFolder').onclick = () => openLocalFolder(app.folderName);
+
+      const filesEl = document.getElementById('drawerFilesList');
+      if (app.files && app.files.length) {
+        filesEl.innerHTML = app.files.map(f => `
+          <button type="button" class="nav-link-btn" style="font-size: 0.76rem;" onclick="openLocalFolder('${esc(app.folderName)}', '${esc(f)}')">
+            ${esc(f)}
+          </button>
+        `).join('');
+      } else {
+        filesEl.innerHTML = '<span style="color: var(--text-tertiary); font-size: 0.82rem;">Aucun fichier gÃ©nÃ©rÃ© dans ce dossier.</span>';
+      }
+
+      document.getElementById('drawerSalary').innerHTML = formatSalary(app.salary_benchmark);
+      document.getElementById('drawerPositioning').textContent = app.positioning || 'Non renseignÃ©.';
+
+      const compSection = document.getElementById('drawerCompanySection');
+      if (app.company_analysis) {
+        compSection.style.display = 'flex';
+        document.getElementById('drawerCompanyAnalysis').textContent = app.company_analysis;
+      } else compSection.style.display = 'none';
+
+      const gatesSection = document.getElementById('drawerGatesSection');
+      if (app.hard_gates || app.keywords) {
+        gatesSection.style.display = 'flex';
+        let html = '';
+        if (app.hard_gates) html += `<div><strong>CritÃ¨res clÃ©s :</strong> ${esc(Array.isArray(app.hard_gates) ? app.hard_gates.join(', ') : app.hard_gates)}</div>`;
+        if (app.keywords) html += `<div style="margin-top: 0.4rem; font-size: 0.8rem; color: var(--text-secondary);"><strong>Mots-clÃ©s :</strong> ${esc(Array.isArray(app.keywords) ? app.keywords.join(', ') : app.keywords)}</div>`;
+        document.getElementById('drawerGates').innerHTML = html;
+      } else gatesSection.style.display = 'none';
+
+      const specSection = document.getElementById('drawerSpecSection');
+      if (app.job_spec) {
+        specSection.style.display = 'flex';
+        document.getElementById('drawerJobSpec').textContent = app.job_spec;
+      } else specSection.style.display = 'none';
+
+      document.getElementById('drawerOverlay').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    async function saveDrawerEdits() {
+      if (!ACTIVE_APP) return;
+      const feedback = document.getElementById('drawerSaveFeedback');
+      feedback.textContent = 'Enregistrement...';
+      try {
+        const res = await fetch('/api/applications/' + encodeURIComponent(ACTIVE_APP.id), {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            status: document.getElementById('drawerStatusSelect').value,
+            next_action: document.getElementById('drawerNextActionInput').value.trim(),
+            cv_notes: document.getElementById('drawerNotesInput').value.trim(),
+          })
+        });
+        const json = await res.json();
+        if (!json.ok) throw new Error(json.error || 'Erreur');
+        feedback.textContent = 'EnregistrÃ© dans application.json';
+        await loadApplications();
+      } catch (e) {
+        feedback.style.color = 'var(--apple-red-text)';
+        feedback.textContent = 'Erreur : ' + e.message;
+      }
+    }
+
+    async function openLocalFolder(folder, file) {
+      try {
+        await fetch('/api/open', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ folder, file })
+        });
+      } catch (e) {
+        alert('Impossible dâ€™ouvrir le chemin local : ' + e.message);
+      }
+    }
+
+    function closeDrawer() {
+      document.getElementById('drawerOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    function handleBackdropClick(e) {
+      if (e.target === document.getElementById('drawerOverlay')) closeDrawer();
+    }
+
+    function openInterviewsModal() {
+      const container = document.getElementById('interviewsListContainer');
+      const items = getScheduledInterviews();
+      if (!items.length) {
+        container.innerHTML = '<div style="text-align: center; color: var(--text-tertiary); padding: 2.5rem;">Aucun entretien ou Ã©chÃ©ance renseignÃ©. Ouvrez une fiche pour ajouter une date.</div>';
+      } else {
+        container.innerHTML = items.map(item => `
+          <div class="interview-item" onclick="closeInterviewsModal(); openDrawerById('${esc(item.id)}')">
+            <div class="interview-item-top">
+              <span class="interview-item-company">${esc(item.company)}</span>
+              ${getStatusBadge(item.status)}
+            </div>
+            <div class="interview-item-role">${esc(item.role || 'Poste')} &bull; <span style="color: var(--text-tertiary);">${esc(item.location || '')}</span></div>
+            <div class="interview-timing-pill">${esc(item.next_action || item.next_interview || 'Entretien en cours')}</div>
+          </div>
+        `).join('');
+      }
+      document.getElementById('interviewsModalOverlay').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeInterviewsModal() {
+      document.getElementById('interviewsModalOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    function handleModalBackdropClick(e) {
+      if (e.target === document.getElementById('interviewsModalOverlay')) closeInterviewsModal();
+    }
+
+    async function openMasterCvModal() {
+      document.getElementById('masterCvFeedback').textContent = 'Chargement...';
+      document.getElementById('masterCvModalOverlay').classList.add('active');
+      document.body.style.overflow = 'hidden';
+      try {
+        const res = await fetch('/api/master-cv', { cache: 'no-store' });
+        const json = await res.json();
+        document.getElementById('masterCvPathLabel').textContent = json.path || 'master-cv.json';
+        document.getElementById('masterCvEditor').value = JSON.stringify(json.data || {}, null, 2);
+        document.getElementById('masterCvFeedback').textContent = '';
+      } catch (e) {
+        document.getElementById('masterCvFeedback').textContent = 'Erreur : ' + e.message;
+      }
+    }
+    function closeMasterCvModal() {
+      document.getElementById('masterCvModalOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    async function saveMasterCvEdits() {
+      const fb = document.getElementById('masterCvFeedback');
+      try {
+        const parsed = JSON.parse(document.getElementById('masterCvEditor').value);
+        const res = await fetch('/api/master-cv', {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(parsed)
+        });
+        const json = await res.json();
+        if (!json.ok) throw new Error(json.error || 'Erreur');
+        fb.style.color = 'var(--apple-green-text)';
+        fb.textContent = 'master-cv.json enregistrÃ© sur votre PC.';
+        loadApplications();
+      } catch (e) {
+        fb.style.color = 'var(--apple-red-text)';
+        fb.textContent = 'JSON invalide ou erreur : ' + e.message;
+      }
+    }
+
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeDrawer();
+        closeInterviewsModal();
+        closeMasterCvModal();
+      }
+    });
+
+    loadApplications();
+  </script>
+</body>
+</html>
+
