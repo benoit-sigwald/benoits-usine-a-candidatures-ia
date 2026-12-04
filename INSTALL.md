@@ -1,4 +1,4 @@
-# Guide d'installation & de personnalisation — Benoit's CV Analyser
+﻿# Guide d'installation & de personnalisation — Benoit's Usine à Candidatures IA
 
 Ce guide explique pas à pas comment installer l'outil sur votre PC (Windows, macOS ou Linux), **entraîner votre assistant IA sur votre propre parcours** et **modifier le modèle de CV/lettre**.
 
@@ -26,8 +26,8 @@ Ce guide explique pas à pas comment installer l'outil sur votre PC (Windows, ma
 ## 2. Installation en 3 commandes
 
 ```bash
-git clone https://github.com/benoit-sigwald/benoits-cv-analyser.git
-cd benoits-cv-analyser
+git clone https://github.com/benoit-sigwald/benoits-usine-a-candidatures-ia.git
+cd benoits-usine-a-candidatures-ia
 npm install
 npm run setup
 ```
@@ -44,7 +44,7 @@ L'assistant `npm run setup` :
 ## 3. Connecter votre assistant IA (zéro MCP requis)
 
 Vous n'avez **aucun serveur MCP** ni aucune base de données à configurer :
-- Ouvrez simplement le dossier cloné `benoits-cv-analyser` dans **Claude Code**, **Antigravity**, **Cursor** ou **Codex**.
+- Ouvrez simplement le dossier cloné `benoits-usine-a-candidatures-ia` dans **Claude Code**, **Antigravity**, **Cursor** ou **Codex**.
 - Votre assistant lit automatiquement `AGENTS.md`, `CLAUDE.md` et les skills dans `.claude/skills/`.
 - Il appelle la CLI locale (`node scripts/cv-cli.mjs ...`) pour toutes les opérations déterministes (génération DOCX, scoring ATS, sauvegarde dans vos dossiers locaux).
 

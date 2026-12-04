@@ -1,7 +1,7 @@
-{
-  "name": "benoits-cv-analyser",
+﻿{
+  "name": "benoits-usine-a-candidatures-ia",
   "version": "1.0.0",
-  "description": "Benoit's CV Analyser — Pipeline local d'analyse d'offres, génération de CV/lettres DOCX 1 page, scoring ATS et tableau de bord de suivi des candidatures (zéro DB, zéro MCP).",
+  "description": "Benoit's Usine à Candidatures IA — Pipeline local d'analyse d'offres, génération de CV/lettres DOCX 1 page, scoring ATS et tableau de bord de suivi des candidatures (zéro DB, zéro MCP).",
   "type": "module",
   "engines": {
     "node": ">=18.0.0"

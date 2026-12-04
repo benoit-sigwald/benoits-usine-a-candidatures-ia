@@ -1,4 +1,4 @@
-// Serveur local zéro-dépendance pour le tableau de bord de suivi des candidatures.
+﻿// Serveur local zéro-dépendance pour le tableau de bord de suivi des candidatures.
 // Lit et écrit directement dans <CV_ROOT>/dossiers/*/application.json et <CV_ROOT>/master-cv.json.
 import http from "node:http";
 import fs from "node:fs";
@@ -147,7 +147,7 @@ export function createDashboardServer(cfg = loadConfig()) {
 
       // GET /health
       if (method === "GET" && (pathname === "/health" || pathname === "/sante")) {
-        return sendJson(res, 200, { status: "ok", service: "benoits-cv-analyser-dashboard", cvRoot: cfg.cvRoot });
+        return sendJson(res, 200, { status: "ok", service: "benoits-usine-a-candidatures-ia-dashboard", cvRoot: cfg.cvRoot });
       }
 
       // Fichiers statiques
@@ -180,7 +180,7 @@ if (isDirectRun) {
   const cfg = loadConfig();
   const server = createDashboardServer(cfg);
   server.listen(cfg.dashboardPort, "127.0.0.1", () => {
-    console.log(`Benoit's CV Analyser — Tableau de bord local : http://127.0.0.1:${cfg.dashboardPort}`);
+    console.log(`Benoit's Usine à Candidatures IA — Tableau de bord local : http://127.0.0.1:${cfg.dashboardPort}`);
     console.log(`Répertoire CV_ROOT : ${cfg.cvRoot}`);
   });
 }

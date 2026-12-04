@@ -1,4 +1,4 @@
-# AGENTS.md — Instructions pour votre assistant IA (Benoit's CV Analyser)
+﻿# AGENTS.md — Instructions pour votre assistant IA (Benoit's Usine à Candidatures IA)
 
 Ce dépôt implémente un pipeline local **zéro-DB et zéro-MCP** pour analyser des offres d'emploi, adapter un CV A4 1 page, rédiger une lettre de motivation et suivre les candidatures sur le PC de l'utilisateur.
 

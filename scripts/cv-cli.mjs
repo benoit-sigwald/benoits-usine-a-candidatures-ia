@@ -1,4 +1,4 @@
-// CLI locale zéro-MCP pour Benoit's CV Analyser.
+﻿// CLI locale zéro-MCP pour Benoit's Usine à Candidatures IA.
 // Utilisable directement par tout assistant IA (Claude Code, Antigravity, Cursor, Codex) ou en terminal.
 import { execFile } from "node:child_process";
 import fs from "node:fs";

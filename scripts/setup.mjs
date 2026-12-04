@@ -1,4 +1,4 @@
-// Assistant d'installation interactif : crée le répertoire CV local, les raccourcis du tableau de bord,
+﻿// Assistant d'installation interactif : crée le répertoire CV local, les raccourcis du tableau de bord,
 // le fichier .env et vérifie les dépendances optionnelles (LibreOffice + PyMuPDF).
 import fs from "node:fs";
 import os from "node:os";
@@ -22,7 +22,7 @@ function createLaunchers(cvRoot, repoRoot, port) {
   const batPath = path.join(cvRoot, "Open-CV-Tracker.bat");
   const batContent = [
     "@echo off",
-    "title Benoit's CV Analyser - Tableau de bord local",
+    "title Benoit's Usine à Candidatures IA - Tableau de bord local",
     `cd /d "${repoRoot}"`,
     `set "CV_ROOT=${cvRoot}"`,
     `set "DASHBOARD_PORT=${port}"`,
@@ -54,7 +54,7 @@ async function main() {
   let chosenDir = defaultDir;
   let chosenPort = Number(opts.port) || current.dashboardPort || 3456;
 
-  console.log("\n=== Installation de Benoit's CV Analyser ===\n");
+  console.log("\n=== Installation de Benoit's Usine à Candidatures IA ===\n");
 
   if (!opts.yes && input.isTTY) {
     const rl = readline.createInterface({ input, output });

@@ -1,4 +1,4 @@
-# Benoit's CV Analyser
+﻿# Benoit's Usine à Candidatures IA
 
 Un pipeline **100 % local, zéro base de données et zéro MCP** pour industrialiser vos candidatures avec **votre propre abonnement IA** (Claude Code, Antigravity, Cursor, Codex, etc.) :
 
@@ -34,8 +34,8 @@ Aucune donnée personnelle ne quitte votre ordinateur pour un serveur tiers : to
 ## Démarrage rapide
 
 ```bash
-git clone https://github.com/benoit-sigwald/benoits-cv-analyser.git
-cd benoits-cv-analyser
+git clone https://github.com/benoit-sigwald/benoits-usine-a-candidatures-ia.git
+cd benoits-usine-a-candidatures-ia
 npm install
 npm run setup
 ```
