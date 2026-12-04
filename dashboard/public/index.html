@@ -1439,7 +1439,26 @@
         filesEl.innerHTML = '<span style="color: var(--text-tertiary); font-size: 0.82rem;">Aucun fichier gÃ©nÃ©rÃ© dans ce dossier.</span>';
       }
 
-      document.getElementById('drawerSalary').innerHTML = formatSalary(app.salary_benchmark);
+      const sb = app.salary_benchmark;
+      let salaryHtml = '<div style="color: var(--text-tertiary)">Aucune donnée de benchmark</div>';
+      if (sb) {
+        if (typeof sb === 'string') {
+          salaryHtml = `<div>${esc(sb)}</div>`;
+        } else {
+          salaryHtml = `
+            <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+              ${sb.package_year_eur ? `<div><strong>Package Annuel :</strong> ${esc(sb.package_year_eur)}</div>` : ''}
+              ${sb.range_year_eur ? `<div><strong>Fourchette Annuelle :</strong> ${esc(sb.range_year_eur)} €/an</div>` : ''}
+              ${sb.base_year_eur ? `<div><strong>Salaire Base :</strong> ${esc(sb.base_year_eur)} €</div>` : ''}
+              ${sb.range_year ? `<div><strong>Fourchette :</strong> ${esc(sb.range_year)} ${esc(sb.currency || '')}</div>` : ''}
+              ${sb.day_rate ? `<div><strong>Taux Journalier (TJM) :</strong> ${esc(sb.day_rate)} €/j</div>` : ''}
+              ${sb.factors ? `<div style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.25rem;"><em>Facteurs :</em> ${esc(sb.factors)}</div>` : ''}
+              ${sb.sources ? `<div style="font-size: 0.76rem; color: var(--text-tertiary);"><em>Sources :</em> ${esc(sb.sources)}</div>` : ''}
+            </div>
+          `;
+        }
+      }
+      document.getElementById('drawerSalary').innerHTML = salaryHtml;
       document.getElementById('drawerPositioning').textContent = app.positioning || 'Non renseignÃ©.';
 
       const compSection = document.getElementById('drawerCompanySection');

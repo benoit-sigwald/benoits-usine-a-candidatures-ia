@@ -79,7 +79,11 @@ try {
       ats_score_before: 72,
       ats_score_after: atsRes.percent,
       status: "sent",
-      salary_benchmark: { range_year_eur: "110 - 130 k" },
+      salary_benchmark: {
+        range_year_eur: "110 - 130 k",
+        factors: "Scope 45 ingénieurs, Lyon/hybride, variable 15 %",
+        sources: "Étude Robert Walters 2026, Glassdoor France, Levels.fyi",
+      },
       cv_notes: "Candidature envoyée",
     }),
     "utf8"
@@ -100,6 +104,7 @@ try {
     assert.equal(rList.ok, true);
     assert.equal(rList.count, 1);
     assert.equal(rList.candidateName, "Alex MARTIN");
+    assert.ok(rList.rows[0].salary_benchmark.sources.includes("Robert Walters"), "Sources salariales conservées");
 
     const id = rList.rows[0].id;
     const rPatch = await fetch(`${base}/api/applications/${encodeURIComponent(id)}`, {
